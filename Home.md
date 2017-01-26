@@ -19,5 +19,13 @@ Step - by - step approach to your first JUnit test case:
 8. JUnit uses annotations to identify the testcases.
 9. In each test case, you need to implement assertEquals method with three arguments - A message, expected output and the actual output.
 
+for Ex:    public static int addition(int a, int b){
+		int c = a + b;
+		return c;
+	}
+
+10. Run the Testclass as JUnit Test.
+
+
 
 
