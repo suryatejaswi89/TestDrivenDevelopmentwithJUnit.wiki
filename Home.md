@@ -15,6 +15,9 @@ Step - by - step approach to your first JUnit test case:
 4. Create a java class BasicOperations.java with methods for all the basic arithmetic operations.
 5. Create a JUnit test class BasicOperations.java -> right click ->new -> JUnitTest case.
 6. Select the class to be tested and click next where you can select all the methods you need to test.
-7.
+7. The Test class is created with pre-populated tests for the methods.
+8. JUnit uses annotations to identify the testcases.
+9. In each test case, you need to implement assertEquals method with three arguments - A message, expected output and the actual output.
+
 
 
