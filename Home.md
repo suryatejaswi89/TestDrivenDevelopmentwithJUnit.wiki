@@ -7,7 +7,7 @@ I just started exploring the Test Driven Development and I find it quite interes
 2. What is JUnit ?
 JUnit is unit test framework that have been developed to write the test cases for Java in java. 
 
-Step - by - step approach to your first JUnit test case:
+#Step - by - step approach to your first JUnit test case:
 
 1. Create a new Java project called JUnittestproject.
 2. Create a src folder and declare a package com.junitproject.test
