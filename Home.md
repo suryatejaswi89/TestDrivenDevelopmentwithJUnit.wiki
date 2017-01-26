@@ -21,9 +21,9 @@ Step - by - step approach to your first JUnit test case:
 
 for Ex:    
     public static int addition(int a, int b){
-		int c = a + b;
-		return c;
-	}
+    int c = a + b;
+    return c;
+    }
 
 10. Run the Testclass as JUnit Test.
 
